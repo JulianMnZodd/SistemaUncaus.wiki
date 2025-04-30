@@ -8,7 +8,9 @@
 5. Agregar que se pueda ver el diagnostico en las internaciones historicas ------**HECHO**
 6. Arreglar el pdf del seguimiento con respecto a la derivacion ----------**Hecho**
 7.Agregar informe de alta --------------**Hecho**
-8. PERMISOS
-9. Mejorar los datos que se muestran en el informe de alta
-10. Solucionar la fecha del seguimiento
+8. PERMISOS.
+9. Mejorar los datos que se muestran en el informe de alta.
+10. Solucionar la fecha del seguimiento.
 11. Solucionar la fecha del informe.
+12. Agregar datos para extranjeros.
+13. Mejorar la interfaz de reserva
