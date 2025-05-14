@@ -9,10 +9,10 @@
 7.Agregar informe de alta --------------**Hecho**
 8. PERMISOS.
 9. Mejorar los datos que se muestran en el informe de alta. -------** Casi Hecho**
-10. Solucionar la fecha del seguimiento.
-11. Solucionar la fecha del informe.
+10. Solucionar la fecha del seguimiento. -----------**Hecho**
+11. Solucionar la fecha del informe. ------------------**Hecho**
 12. Agregar datos para extranjeros. --------*Hecho pero revisar el pasaporte*
-13. Mejorar la interfaz de reserva.
-14. Agregar template para 403, 404
+13. Mejorar la interfaz de reserva. -----------**Hecho**
+14. Agregar template para 403, 404 ------------**Hecho**
 15. Cambiar los gráficos para que deje elegir un rango de dias.
 16. 
