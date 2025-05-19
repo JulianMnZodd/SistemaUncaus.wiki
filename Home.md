@@ -32,4 +32,6 @@ Vistas:
 alinear los botones de internaciones activas
 mejorar los botones "volver atras" para que sean iguales
 alinear el boton generar informe con las fechas
+
 18. Consultar los datos de las obra sociales
+19. Validar los datos del personal en form
