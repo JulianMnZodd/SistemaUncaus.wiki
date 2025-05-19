@@ -16,6 +16,20 @@
 14. Agregar template para 403, 404 ------------**Hecho**
 15. Cambiar los gráficos para que deje elegir un rango de dias.
 16. Arreglar el asignar cama. -------------**HECHO**
-17. El recepcionista es el único que puede crear pacientes.
+17. El recepcionista es el único que puede crear pacientes.--------**HECHO**
+Editar paciente:
+	el estado del paciente falta agregar*****
+	Campos no controla errores en algunos casos-----*******
+	se agregó el boton "cancelar" pero no realiza funcion******
 
+Registrar paciente: 
+	se ingresa el dni con 1 solo numero******
+	se ingresan nombres con numeros
+	almacena pacientes que tengan fecha de nacimiento del futuro**********
+	se ingresan numeros de telefono con 1 digito
 
+Vistas:
+alinear los botones de internaciones activas
+mejorar los botones "volver atras" para que sean iguales
+alinear el boton generar informe con las fechas
+18. Consultar los datos de las obra sociales
