@@ -33,9 +33,14 @@ alinear los botones de internaciones activas
 mejorar los botones "volver atras" para que sean iguales
 alinear el boton generar informe con las fechas
 
-18. Consultar los datos de las obra sociales --> Agregar cuil en pacientes
 19. Validar los datos del personal en form*************
 20. Solucionar que no muestra el nombre del paciente en el listado de habitaciones al derivar************
 21. Lo de los permisos************
 22. Que guarde la fecha de nacimiento al editar**************
 23. Que se libere la cama al expirar
+24. Modificar el fomulario del paciente para que se cree la obra social
+25. Agregar editar seguimiento
+25. Arreglar boton de cancelar en editar paciente
+26. Controlar aviso en blanco del reporte
+27. Validar campos del seguimiento
+28. Recuperar constraseña
